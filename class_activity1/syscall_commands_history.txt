@@ -1,0 +1,48 @@
+    1  man sudo_root
+    2  ls
+    3  tree
+    4  sudo ls
+    5  ls
+    6  ./gradlew tasks
+    7  java --version
+    8  ls
+    9  whoami
+   10  top
+   11  clear
+   12  gradle --version
+   13  ls
+   14  tree
+   15  ssh gic-tek-chansetha@192.168.21.251
+   16  ssh gic-tek-chansetha@192.168.20.231
+   17  ls
+   18  mkdir class_activity1
+   19  ls
+   20  cd class_activity1/
+   21  nano print_syscall.c
+   22  ls
+   23  gcc --version
+   24  sudo apt install gcc
+   25  gcc --version
+   26  gcc print_syscall.c 
+   27  ./print_syscall.c
+   28  ls
+   29  sudo ./print_syscall.c
+   30  gcc print_syscall.c -o print_syscall
+   31  ls
+   32  ./print_syscall 
+   33  ./a.out
+   34  ls
+   35  nano result.txt
+   36  touch copyresult.txt
+   37  ls
+   38  tree
+   39  snap info tree
+   40  sudo apt install tree
+   41  tree
+   42  nano copyfilesyscall.c
+   43  gcc copyfilesyscall.c -o copyfilesyscall
+   44  ./copyfilesyscall 
+   45  ls
+   46  cat copyresult.txt 
+   47  cat result.txt 
+   48  history | tail -n 50 > syscall_commands_history.txt

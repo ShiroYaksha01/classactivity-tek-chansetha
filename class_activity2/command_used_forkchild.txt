@@ -1,0 +1,15 @@
+   72  scp -r class_activity1/ shiro@192.168.20.227:/home/gic-tek-chansetha
+   73  scp -r class_activity1/ tek-chansetha@192.168.20.227:/home/gic-tek-chansetha
+   74  scp -r class_activity1/ gic-tek-chansetha@192.168.20.227:/home/gic-tek-chansetha
+   75  clear
+   76  ls
+   77  mkdir class_activity2
+   78  ls
+   79  cd class_activity2
+   80  touch forkchild.c
+   81  nano forkchild.c 
+   82  gcc -o forkchild forkchild.c 
+   83  ls
+   84  ./forkchild > result_forkchild.txt
+   85  ls
+   86  history | tail -n 15 > command_used_forkchild.txt
